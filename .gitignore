@@ -1,0 +1,19 @@
+# 建置產物（執行 npm run build 會重新產生）
+cloudflare/public/
+cloudflare/src/quizzes.json
+node_modules/
+.wrangler/
+.dev.vars
+.env
+
+# 授權不明，已停用（見 assets/savanna/CREDITS.md 2026-11-15 紀錄）
+assets/savanna/animals/gazelle.glb
+
+# 「資料素養」專題：線上版不公開，也不放進 repo
+data/graphs.js
+data/iris.js
+data/quizzes/case-iris.json
+data/quizzes/iris-petal.json
+data/tasks/
+js/charts.js
+learn.html

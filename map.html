@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>學習進度地圖｜學生端</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/teacher.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="labels"></div>
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <header class="hud-top">
+    <a id="back-link" class="hud-btn" href="index.html">← 知識圖譜</a>
+    <div class="brand">
+      <strong>學習進度地圖</strong>
+      <span id="graph-title"></span>
+    </div>
+    <span id="live" class="hud-btn live"><span class="dot"></span><span id="live-text">連線中…</span></span>
+    <span id="counts" class="hud-btn"></span>
+  </header>
+
+  <aside class="legend-card">
+    <div><span class="lg-person me"></span>金色、腳下有光圈＝你</div>
+    <div><span class="lg-person"></span>其他方塊人＝其他練習的人（匿名），排在最近作答的節點前</div>
+    <div><span class="lg-person idle"></span>灰色＝5 分鐘內沒有作答</div>
+    <div><span class="lg-districts"></span>不同顏色＝不同類別的街區</div>
+    <div><span class="lg-building"></span>樓越高、窗戶越亮＝完成這個節點的人越多</div>
+  </aside>
+
+  <aside class="side">
+    <nav class="tabs" role="tablist">
+      <button type="button" data-tab="overview" aria-selected="true">我的進度</button>
+      <button type="button" data-tab="node">節點</button>
+    </nav>
+    <div id="side-body" class="side-body"></div>
+  </aside>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <script>window.KG_MAP_MODE = 'student';</script>
+  <script src="data/subjects.js"></script>
+  <script src="data/graphs.js"></script>
+  <script src="data/graphs/soc-hist-tw.js"></script>
+  <script src="data/graphs/soc-hist-ea.js"></script>
+  <script src="data/graphs/soc-hist-world.js"></script>
+  <script src="data/graphs/soc-geo-skill.js"></script>
+  <script src="data/graphs/soc-geo-human.js"></script>
+  <script src="data/graphs/soc-geo-apac.js"></script>
+  <script src="data/graphs/soc-geo-world.js"></script>
+  <script src="data/graphs/soc-civ-politics.js"></script>
+  <script src="data/graphs/soc-civ-law.js"></script>
+  <script src="data/graphs/soc-civ-econ.js"></script>
+  <script src="data/graphs/soc-civ-society.js"></script>
+  <script src="data/graphs/sci-physics.js"></script>
+  <script src="data/graphs/sci-chemistry.js"></script>
+  <script src="data/graphs/sci-biology.js"></script>
+  <script src="data/graphs/sci-earth.js"></script>
+  <script src="data/graphs/sci-inquiry.js"></script>
+  <script src="data/graphs/math-a.js"></script>
+  <script src="data/graphs/math-b.js"></script>
+  <script src="data/graphs/chi-reading.js"></script>
+  <script src="data/graphs/chi-writing.js"></script>
+  <script src="data/graphs/eng-gsat.js"></script>
+  <script src="js/layout.js"></script>
+  <script type="module" src="js/progress-map.js"></script>
+</body>
+</html>

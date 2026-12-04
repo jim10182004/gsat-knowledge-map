@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>學測知識地圖</title>
+  <meta name="description" content="把學測範圍畫成知識圖譜，一個概念一個概念練習。免登入，直接開始。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="home">
+  <header class="hero">
+    <p class="eyebrow">108 課綱・學測</p>
+    <h1>學測知識地圖</h1>
+    <p class="lead">把考試範圍畫成一張張知識圖譜。點開概念看重點，做練習題確認自己真的懂了。</p>
+    <ul class="perks">
+      <li>免登入，打開就能練習</li>
+      <li>每題都有解說與全站答對率</li>
+      <li>3D 進度地圖，看看大家練到哪</li>
+    </ul>
+  </header>
+
+  <main class="home-main">
+    <section aria-labelledby="subjects-title">
+      <h2 id="subjects-title" class="sec-h">選擇科目</h2>
+      <div id="subject-grid" class="subject-grid"></div>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title" class="sec-h">專題</h2>
+      <div id="project-grid" class="subject-grid"></div>
+    </section>
+  </main>
+
+  <footer class="home-foot">
+    <p>練習題由本站依 108 課綱自行編寫，為學測風格練習，並非大考中心試題。內容如有錯誤，歡迎回報。</p>
+    <p>練習進度只存在你這台瀏覽器，不收集姓名或任何個人資料。</p>
+  </footer>
+
+  <script src="data/subjects.js"></script>
+  <script src="data/graphs.js"></script>
+  <script src="data/graphs/soc-hist-tw.js"></script>
+  <script src="data/graphs/soc-hist-ea.js"></script>
+  <script src="data/graphs/soc-hist-world.js"></script>
+  <script src="data/graphs/soc-geo-skill.js"></script>
+  <script src="data/graphs/soc-geo-human.js"></script>
+  <script src="data/graphs/soc-geo-apac.js"></script>
+  <script src="data/graphs/soc-geo-world.js"></script>
+  <script src="data/graphs/soc-civ-politics.js"></script>
+  <script src="data/graphs/soc-civ-law.js"></script>
+  <script src="data/graphs/soc-civ-econ.js"></script>
+  <script src="data/graphs/soc-civ-society.js"></script>
+  <script src="data/graphs/sci-physics.js"></script>
+  <script src="data/graphs/sci-chemistry.js"></script>
+  <script src="data/graphs/sci-biology.js"></script>
+  <script src="data/graphs/sci-earth.js"></script>
+  <script src="data/graphs/sci-inquiry.js"></script>
+  <script src="data/graphs/math-a.js"></script>
+  <script src="data/graphs/math-b.js"></script>
+  <script src="data/graphs/chi-reading.js"></script>
+  <script src="data/graphs/chi-writing.js"></script>
+  <script src="data/graphs/eng-gsat.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

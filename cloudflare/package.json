@@ -1,0 +1,14 @@
+{
+  "name": "gsat-knowledge-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "學測知識地圖的 Cloudflare 部署版（Worker + D1 + Static Assets）",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && wrangler dev --local",
+    "deploy": "node build.mjs && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.158.0"
+  }
+}

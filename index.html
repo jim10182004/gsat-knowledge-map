@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>學測知識地圖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="home-link" href="home.html" title="回到所有科目">← 所有科目</a>
+    <div class="title-block">
+      <div class="title-row">
+        <h1 id="graph-title"></h1>
+        <span id="subject-name" class="badge"></span>
+      </div>
+      <p id="graph-subtitle" class="subtitle"></p>
+    </div>
+    <nav id="graph-tabs" class="tabs" role="tablist" aria-label="切換圖譜"></nav>
+    <a id="map-link" class="map-link" href="map.html" hidden>進度地圖</a>
+    <button id="student-chip" class="student-chip" type="button" hidden>匿名練習中</button>
+    <button id="ai-btn" class="ai-btn" type="button"><span data-icon="sparkle"></span>AI 學習空間</button>
+  </header>
+
+  <main class="layout">
+    <aside class="panel nav-panel">
+      <h2>圖譜導覽</h2>
+      <div class="search">
+        <span class="search-icon" data-icon="search"></span>
+        <input id="search" type="search" placeholder="搜尋概念或資源" autocomplete="off" aria-label="搜尋概念或資源">
+        <ul id="search-results" class="search-results" hidden></ul>
+      </div>
+
+      <div id="info-card" class="info-card" hidden></div>
+
+      <ul class="legend">
+        <li><span class="dot dot-center"></span>中心主題</li>
+        <li><span class="dot dot-category"></span><span id="cat-count">核心類別</span></li>
+        <li><span class="dot dot-sub"></span>子類別</li>
+      </ul>
+      <hr>
+      <p class="hint">點類別可顯示／隱藏該分支</p>
+      <ul id="cat-legend" class="legend cat-legend"></ul>
+      <hr>
+      <ul class="legend">
+        <li><span class="line line-solid"></span>隸屬關係</li>
+        <li><span class="line line-dashed"></span>跨類別連結</li>
+      </ul>
+      <label class="check"><input type="checkbox" id="show-all-cross">顯示全部跨類別連結</label>
+    </aside>
+
+    <section class="graph-area" aria-label="知識圖譜">
+      <div id="cy"></div>
+      <div class="zoom-bar">
+        <button id="zoom-fit" type="button" class="icon-btn" title="符合畫面" aria-label="符合畫面"><span data-icon="fit"></span></button>
+        <button id="zoom-out" type="button" class="icon-btn" title="縮小" aria-label="縮小"><span data-icon="minus"></span></button>
+        <input id="zoom-slider" type="range" min="25" max="300" step="5" value="100" aria-label="縮放比例">
+        <button id="zoom-in" type="button" class="icon-btn" title="放大" aria-label="放大"><span data-icon="plus"></span></button>
+        <span id="zoom-label" class="zoom-label">100%</span>
+      </div>
+    </section>
+
+    <aside class="panel detail-panel">
+      <h2 id="detail-heading">概念詳情</h2>
+      <div id="detail-body"></div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+  <script src="data/subjects.js"></script>
+  <script src="data/graphs.js"></script>
+  <script src="data/graphs/soc-hist-tw.js"></script>
+  <script src="data/graphs/soc-hist-ea.js"></script>
+  <script src="data/graphs/soc-hist-world.js"></script>
+  <script src="data/graphs/soc-geo-skill.js"></script>
+  <script src="data/graphs/soc-geo-human.js"></script>
+  <script src="data/graphs/soc-geo-apac.js"></script>
+  <script src="data/graphs/soc-geo-world.js"></script>
+  <script src="data/graphs/soc-civ-politics.js"></script>
+  <script src="data/graphs/soc-civ-law.js"></script>
+  <script src="data/graphs/soc-civ-econ.js"></script>
+  <script src="data/graphs/soc-civ-society.js"></script>
+  <script src="data/graphs/sci-physics.js"></script>
+  <script src="data/graphs/sci-chemistry.js"></script>
+  <script src="data/graphs/sci-biology.js"></script>
+  <script src="data/graphs/sci-earth.js"></script>
+  <script src="data/graphs/sci-inquiry.js"></script>
+  <script src="data/graphs/math-a.js"></script>
+  <script src="data/graphs/math-b.js"></script>
+  <script src="data/graphs/chi-reading.js"></script>
+  <script src="data/graphs/chi-writing.js"></script>
+  <script src="data/graphs/eng-gsat.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="data/iris.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

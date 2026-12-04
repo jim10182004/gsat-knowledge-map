@@ -1,0 +1,1169 @@
+{
+  "_說明": "學測英文｜詞彙、閱讀與寫作自編單選練習，附詳解及逐選項解析。",
+  "eng-gsat-vocab": [
+    {
+      "id": "eng-gsat-vocab-q1",
+      "q": "The instructions were so _____ that even first-time visitors knew where to return their keys.",
+      "options": [
+        "narrow",
+        "rare",
+        "equal",
+        "clear"
+      ],
+      "answer": 3,
+      "explain": "即使首次造訪的人也知道如何還鑰匙，顯示說明清楚。",
+      "notes": [
+        "narrow 通常描述寬度或範圍。",
+        "rare 是罕見，無法說明訪客容易理解。",
+        "equal 指相等，句中沒有比較兩個量。",
+        "正解。即使首次造訪的人也知道如何還鑰匙，顯示說明清楚。"
+      ]
+    },
+    {
+      "id": "eng-gsat-vocab-q2",
+      "q": "The two reports give different totals. Before quoting either figure, we should _____ the numbers against the original records.",
+      "options": [
+        "remove",
+        "verify",
+        "deliver",
+        "reserve"
+      ],
+      "answer": 1,
+      "explain": "verify 是查證，和比對原始紀錄的目的吻合。",
+      "notes": [
+        "remove 是移除，題意是查核。",
+        "正解。verify 是查證，和比對原始紀錄的目的吻合。",
+        "deliver 是交付或運送。",
+        "reserve 是預留或預約。"
+      ]
+    },
+    {
+      "id": "eng-gsat-vocab-q3",
+      "q": "The apartment is small, but its _____ furniture can be folded away whenever we need more room.",
+      "options": [
+        "fragile",
+        "flexible",
+        "formal",
+        "familiar"
+      ],
+      "answer": 1,
+      "explain": "可折收並因應不同需要，表示使用方式有彈性。",
+      "notes": [
+        "fragile 強調容易損壞。",
+        "正解。可折收並因應不同需要，表示使用方式有彈性。",
+        "formal 是正式的，與可折收無關。",
+        "familiar 表示熟悉，沒有說明可調整的特性。"
+      ]
+    }
+  ],
+  "eng-gsat-collocation": [
+    {
+      "id": "eng-gsat-collocation-q1",
+      "q": "After noticing the mistake, Lena took responsibility _____ sending the wrong file.",
+      "options": [
+        "by",
+        "at",
+        "from",
+        "for"
+      ],
+      "answer": 3,
+      "explain": "固定搭配是 take responsibility for，後面可接動名詞。",
+      "notes": [
+        "by＋動名詞通常表示方法；此處要說明責任的內容。",
+        "take responsibility 不以 at 引出所負責的事。",
+        "from 常引出來源，與本句搭配不合。",
+        "正解。固定搭配是 take responsibility for，後面可接動名詞。"
+      ]
+    },
+    {
+      "id": "eng-gsat-collocation-q2",
+      "q": "We moved the extra chairs to make _____ for people using wheelchairs.",
+      "options": [
+        "sense",
+        "a living",
+        "room",
+        "a point"
+      ],
+      "answer": 2,
+      "explain": "make room for 表示騰出空間給某人或某物。",
+      "notes": [
+        "make sense 表示合理或說得通。",
+        "make a living 指謀生。",
+        "正解。make room for 表示騰出空間給某人或某物。",
+        "make a point of 表示特別注意去做某事。"
+      ]
+    },
+    {
+      "id": "eng-gsat-collocation-q3",
+      "q": "I forgot to bring the printed map, so I had to _____ my phone for directions.",
+      "options": [
+        "look after",
+        "rely on",
+        "run into",
+        "give up"
+      ],
+      "answer": 1,
+      "explain": "rely on 表示依賴，此處指靠手機找路。",
+      "notes": [
+        "look after 指照料。",
+        "正解。rely on 表示依賴，此處指靠手機找路。",
+        "run into 常指碰巧遇到人或問題。",
+        "give up 表示放棄，與使用手機找路不同。"
+      ]
+    }
+  ],
+  "eng-gsat-cloze": [
+    {
+      "id": "eng-gsat-cloze-q1",
+      "q": "The old lights wasted a lot of energy. Last July, the school _____ them with LEDs. Since then, the building has used less electricity.",
+      "options": [
+        "has replaced",
+        "replaces",
+        "replaced",
+        "will replace"
+      ],
+      "answer": 2,
+      "explain": "Last July 是明確過去時間，當時完成的替換用簡單過去式。",
+      "notes": [
+        "本句的 Last July 指已結束的過去時間，不搭配此處的現在完成式。",
+        "現在簡單式不合已完成的過去事件。",
+        "正解。Last July 是明確過去時間，當時完成的替換用簡單過去式。",
+        "更換已發生，不能用未來式。"
+      ]
+    },
+    {
+      "id": "eng-gsat-cloze-q2",
+      "q": "Nora had checked the route the night before. _____ the bus was delayed, she still arrived on time.",
+      "options": [
+        "Because",
+        "Although",
+        "Unless",
+        "So that"
+      ],
+      "answer": 1,
+      "explain": "後半句結果與公車誤點形成讓步關係。",
+      "notes": [
+        "公車誤點不是她準時到達的原因。",
+        "正解。後半句結果與公車誤點形成讓步關係。",
+        "unless 表示除非，不符合誤點已發生的語意。",
+        "so that 引出目的，本句沒有把誤點寫成目的。"
+      ]
+    },
+    {
+      "id": "eng-gsat-cloze-q3",
+      "q": "The volunteers brought several tools, some of _____ were used to fix the broken sign.",
+      "options": [
+        "which",
+        "whom",
+        "that",
+        "them"
+      ],
+      "answer": 0,
+      "explain": "先行詞為 tools，非限定關係子句以 some of which 連接。",
+      "notes": [
+        "正解。先行詞為 tools，非限定關係子句以 some of which 連接。",
+        "whom 用於人，本句回指工具。",
+        "that 不接在此處的介系詞 of 後。",
+        "some of them 若形成另一獨立子句，需要另加連接詞或改用分號等標點。"
+      ]
+    }
+  ],
+  "eng-gsat-word-bank": [
+    {
+      "id": "eng-gsat-word-bank-q1",
+      "q": "The first rehearsal was interrupted by noise from the street. The group shut the windows, and the singers could hear one another more _____.",
+      "options": [
+        "carelessly",
+        "clear",
+        "clearly",
+        "clarity"
+      ],
+      "answer": 2,
+      "explain": "hear 需要副詞修飾，關窗後聽得更清楚也符合語意。",
+      "notes": [
+        "詞性雖合，但關窗的結果是改善聽清楚的程度。",
+        "clear 是形容詞，這裡修飾動詞 hear。",
+        "正解。hear 需要副詞修飾，關窗後聽得更清楚也符合語意。",
+        "clarity 是名詞。"
+      ]
+    },
+    {
+      "id": "eng-gsat-word-bank-q2",
+      "q": "The path was closed for repairs, so the guide offered a practical _____: a longer route through the park.",
+      "options": [
+        "alternative",
+        "audience",
+        "decisive",
+        "occasionally"
+      ],
+      "answer": 0,
+      "explain": "冒號後提出另一條路，alternative 表示替代方案。",
+      "notes": [
+        "正解。冒號後提出另一條路，alternative 表示替代方案。",
+        "audience 指聽眾或觀眾，不是一條路線。",
+        "decisive 為形容詞，空格需要名詞。",
+        "occasionally 是副詞。"
+      ]
+    },
+    {
+      "id": "eng-gsat-word-bank-q3",
+      "q": "The club started with just one shelf of donated books. Over several months, the collection grew _____ as more neighbors brought books.",
+      "options": [
+        "urgent",
+        "exactly",
+        "accident",
+        "gradually"
+      ],
+      "answer": 3,
+      "explain": "over several months 暗示逐步累積；gradually 修飾 grew。",
+      "notes": [
+        "urgent 是形容詞，且與逐步增加不符。",
+        "exactly 常修飾數字或強調精確，句中沒有精確數量。",
+        "accident 是名詞，不能在此修飾 grew。",
+        "正解。over several months 暗示逐步累積；gradually 修飾 grew。"
+      ]
+    }
+  ],
+  "eng-gsat-structure": [
+    {
+      "id": "eng-gsat-structure-q1",
+      "q": "A class wanted to know which cups kept water warm longest. [Blank] The students then checked the temperature in every cup after ten minutes. Which sentence fits the blank?",
+      "options": [
+        "The students left school before the experiment began.",
+        "The class decided to stop using cups entirely.",
+        "The cups had already been thrown away.",
+        "They poured the same amount of warm water into each cup."
+      ],
+      "answer": 3,
+      "explain": "先交代準備杯子與溫水，才接得上 then checked。",
+      "notes": [
+        "後文顯示他們有完成測量。",
+        "後文仍量測每一杯，與停止使用杯子不合。",
+        "已丟掉就無法測量杯中水溫。",
+        "正解。先交代準備杯子與溫水，才接得上 then checked。"
+      ]
+    },
+    {
+      "id": "eng-gsat-structure-q2",
+      "q": "The community garden used to keep all its tools in one shed. [Blank] As a result, volunteers no longer have to cross the entire garden just to get a shovel. Which sentence fits the blank?",
+      "options": [
+        "This year, it added a second storage box near the far end of the garden.",
+        "The shed was moved farther away from all of the garden plots.",
+        "The garden removed every shovel from the site.",
+        "The old shed was painted the same color as before."
+      ],
+      "answer": 0,
+      "explain": "增加較遠端的存放點，可解釋不用走過整座花園。",
+      "notes": [
+        "正解。增加較遠端的存放點，可解釋不用走過整座花園。",
+        "移得更遠無法解釋後文所說的便利。",
+        "移除鏟子無法解釋志工現在更容易取得鏟子。",
+        "油漆顏色不影響取用距離。"
+      ]
+    },
+    {
+      "id": "eng-gsat-structure-q3",
+      "q": "At first, the team sent reminders every day. Members soon began ignoring the messages. [Blank] After the change, more people read the announcements. Which sentence fits the blank?",
+      "options": [
+        "Members forgot that they had ever joined a team.",
+        "The team switched to one short reminder each week.",
+        "The team stopped communicating with members altogether.",
+        "The team continued sending exactly the same reminders."
+      ],
+      "answer": 1,
+      "explain": "this change 指把每天通知改為每週一次。",
+      "notes": [
+        "這沒有說明團隊改變了什麼。",
+        "正解。this change 指把每天通知改為每週一次。",
+        "後句仍有公告供成員閱讀。",
+        "後句提到改變，這個選項沒有改變做法。"
+      ]
+    }
+  ],
+  "eng-gsat-main": [
+    {
+      "id": "eng-gsat-main-q1",
+      "q": "A town library began lending simple repair tools. At first, it expected people to borrow them mainly to save money. In a follow-up survey, many borrowers said the program also made them more willing to try small repairs. Which title best fits the passage?",
+      "options": [
+        "A Library Program That Encouraged People to Try Repairs",
+        "Why Libraries Should Stop Lending Books",
+        "How to Build Your Own Repair Tools",
+        "The History of a Town's Oldest Library"
+      ],
+      "answer": 0,
+      "explain": "文章從借工具計畫談到讀者更願意自己試著修理。",
+      "notes": [
+        "正解。文章從借工具計畫談到讀者更願意自己試著修理。",
+        "文中沒有主張停止借書。",
+        "短文並未教人製作工具。",
+        "沒有介紹館史。"
+      ]
+    },
+    {
+      "id": "eng-gsat-main-q2",
+      "q": "A school added shade near its outdoor seats. Staff noticed that students spent more breaks there after the change. They now plan to try similar improvements in two other parts of the campus. What is the main point?",
+      "options": [
+        "Outdoor breaks have been replaced by indoor classes.",
+        "A change to the seating area was followed by more outdoor use.",
+        "The school finished rebuilding two other areas.",
+        "Students asked the school to remove every outdoor seat."
+      ],
+      "answer": 1,
+      "explain": "涵蓋措施、觀察結果和後續規劃。",
+      "notes": [
+        "與文中學生在戶外停留更多不符。",
+        "正解。涵蓋措施、觀察結果和後續規劃。",
+        "其他地點仍在規劃中。",
+        "學校增設遮蔭，沒有移除座椅。"
+      ]
+    },
+    {
+      "id": "eng-gsat-main-q3",
+      "q": "A notice reads: “Bring any clean container to our Saturday workshop. We will show you how to turn it into a small planter. All other materials are provided. Please sign up by Friday.” Why was the notice written?",
+      "options": [
+        "To invite people to a workshop and tell them how to prepare.",
+        "To sell ready-made planters online.",
+        "To explain why participants should avoid using containers.",
+        "To report what happened at a past workshop."
+      ],
+      "answer": 0,
+      "explain": "公告同時說明活動、要帶的材料及報名期限。",
+      "notes": [
+        "正解。公告同時說明活動、要帶的材料及報名期限。",
+        "內容是教學活動，未提到網路販售。",
+        "公告正要求攜帶乾淨的容器。",
+        "使用 will 並要求報名，活動尚未舉行。"
+      ]
+    }
+  ],
+  "eng-gsat-inference": [
+    {
+      "id": "eng-gsat-inference-q1",
+      "q": "The repair desk is open from 4 to 6 p.m. on Tuesdays and Thursdays. A repair takes at least 30 minutes, and all repairs must finish before the desk closes. Which arrival could allow enough time?",
+      "options": [
+        "Thursday at 5:15 p.m.",
+        "Thursday at 6:00 p.m.",
+        "Tuesday at 5:45 p.m.",
+        "Wednesday at 4:30 p.m."
+      ],
+      "answer": 0,
+      "explain": "星期四營業，且距離關門還有 45 分鐘。",
+      "notes": [
+        "正解。星期四營業，且距離關門還有 45 分鐘。",
+        "這是關門時間。",
+        "距離關門只剩 15 分鐘。",
+        "星期三未開放。"
+      ]
+    },
+    {
+      "id": "eng-gsat-inference-q2",
+      "q": "Mina put the empty bottles beside the cardboard boxes. She labeled the boxes because they would be used again at the next event. What does “they” refer to?",
+      "options": [
+        "The cardboard boxes",
+        "The labels",
+        "The next events",
+        "The empty bottles"
+      ],
+      "answer": 0,
+      "explain": "前句說她在箱子上貼標籤，because 子句交代箱子還要使用。",
+      "notes": [
+        "正解。前句說她在箱子上貼標籤，because 子句交代箱子還要使用。",
+        "labels 不是前文的名詞先行詞。",
+        "the next event 為單數，且出現在代名詞後。",
+        "文中標示的是箱子，並未說瓶子下次會再用。"
+      ]
+    },
+    {
+      "id": "eng-gsat-inference-q3",
+      "q": "Two cafés sell the same drink. Café A charges $3 plus a $1 refundable cup deposit. Café B charges $3.50 with no deposit. A customer who returns the cup wants the lower final cost. Which café should the customer choose?",
+      "options": [
+        "Café A, because the deposit is returned.",
+        "Either café, because both have the same final cost.",
+        "Café B, because its payment at the counter is lower.",
+        "Café A, because no deposit is charged."
+      ],
+      "answer": 0,
+      "explain": "退還押金後 A 的最終支出為 $3，低於 $3.50。",
+      "notes": [
+        "正解。退還押金後 A 的最終支出為 $3，低於 $3.50。",
+        "退押金後兩者差 $0.50。",
+        "B 的當下支出較低，但題目比較退杯後的最終成本。",
+        "A 先收押金，退杯後才返還。"
+      ]
+    }
+  ],
+  "eng-gsat-integrate": [
+    {
+      "id": "eng-gsat-integrate-q1",
+      "q": "The school added a ramp at the library entrance. In the next month, more students using wheelchairs visited the library. Which summary keeps both the action and the reported result?",
+      "options": [
+        "Every student visited the library because of the ramp.",
+        "The library closed for a month to install new stairs.",
+        "The number of wheelchair users in the school declined.",
+        "After the school installed a ramp, library visits by students using wheelchairs increased."
+      ],
+      "answer": 3,
+      "explain": "保留安裝斜坡和之後到訪人數增加兩項資訊。",
+      "notes": [
+        "把部分學生的觀察擴大為所有人，並斷定因果。",
+        "原文沒有關館，新增的是斜坡。",
+        "文中說的是圖書館到訪情形。",
+        "正解。保留安裝斜坡和之後到訪人數增加兩項資訊。"
+      ]
+    },
+    {
+      "id": "eng-gsat-integrate-q2",
+      "q": "The first survey asked 40 students about the reading corner. Twenty-four wanted softer lighting. Which word completes the summary “Softer lighting was the _____ of more than half the students surveyed”?",
+      "options": [
+        "preferably",
+        "preferred",
+        "prefer",
+        "preference"
+      ],
+      "answer": 3,
+      "explain": "24/40 超過一半；preference 是偏好，符合名詞位置。",
+      "notes": [
+        "preferably 是副詞。",
+        "preferred 可作形容詞或動詞過去式，不能單獨當這裡的名詞。",
+        "prefer 是動詞。",
+        "正解。24/40 超過一半；preference 是偏好，符合名詞位置。"
+      ]
+    },
+    {
+      "id": "eng-gsat-integrate-q3",
+      "q": "One route takes 15 minutes on foot. The bus ride takes 8 minutes, but buses usually come only every 20 minutes. What extra fact is most useful for deciding which option is faster right now?",
+      "options": [
+        "How many people walked yesterday.",
+        "When the next bus will arrive.",
+        "What the ticket looks like.",
+        "What color the bus seats are."
+      ],
+      "answer": 1,
+      "explain": "把等車時間和 8 分鐘車程相加才能和步行比較。",
+      "notes": [
+        "昨日步行人數無法決定現在的等待時間。",
+        "正解。把等車時間和 8 分鐘車程相加才能和步行比較。",
+        "車票外觀與時間比較無關。",
+        "座椅顏色不影響用時。"
+      ]
+    }
+  ],
+  "eng-gsat-translation": [
+    {
+      "id": "eng-gsat-translation-q1",
+      "q": "「我從去年起就在這裡當志工。」哪個譯句最符合持續到現在的語意？",
+      "options": [
+        "I volunteered here for last year.",
+        "I have volunteered here since last year.",
+        "I am volunteer here since last year.",
+        "I will volunteer here since last year."
+      ],
+      "answer": 1,
+      "explain": "現在完成式搭配 since＋起始時間，表示志工經歷延續至今。",
+      "notes": [
+        "for 後應接一段時間，last year 是具體時間點或時段用語；過去式也未表達延續。",
+        "正解。現在完成式搭配 since＋起始時間，表示志工經歷延續至今。",
+        "volunteer 作名詞時需適當冠詞；用此句式也未表達延續。",
+        "未來式與去年開始且延續至今的意思不合。"
+      ]
+    },
+    {
+      "id": "eng-gsat-translation-q2",
+      "q": "「我們決定搭公車，而不開車。」哪個譯句語意和文法都最合適？",
+      "options": [
+        "We decided to take the bus because we drove.",
+        "We decided to drive instead of taking the bus.",
+        "We decided to take the bus instead of driving.",
+        "We decided taking the bus instead of drive."
+      ],
+      "answer": 2,
+      "explain": "decide to 後接原形動詞，instead of 後接動名詞。",
+      "notes": [
+        "because 引出原因，未表達「而不」。",
+        "文法可成立，但把兩個選擇的方向顛倒。",
+        "正解。decide to 後接原形動詞，instead of 後接動名詞。",
+        "decided 在此應接不定詞，介系詞 of 後不接原形動詞。"
+      ]
+    },
+    {
+      "id": "eng-gsat-translation-q3",
+      "q": "「如果明天下雨，我們就把活動移到室內。」哪個譯句最自然？",
+      "options": [
+        "If it rained yesterday, we will move the event indoors.",
+        "If it rain tomorrow, we will move the event indoors.",
+        "If it rains tomorrow, we will move the event indoors.",
+        "If it rains tomorrow, we will move the event outdoors."
+      ],
+      "answer": 2,
+      "explain": "一般未來條件句的 if 子句用現在式，主句可用 will。",
+      "notes": [
+        "yesterday 將條件改成昨天。",
+        "現在簡單式主詞 it 搭配 rains。",
+        "正解。一般未來條件句的 if 子句用現在式，主句可用 will。",
+        "outdoors 表示室外。"
+      ]
+    }
+  ],
+  "eng-gsat-paragraph": [
+    {
+      "id": "eng-gsat-paragraph-q1",
+      "q": "A paragraph begins, “Sharing notes can help students find gaps in their understanding.” Which sentence best develops the idea?",
+      "options": [
+        "Every student always learns perfectly from shared notes.",
+        "Some notebooks are made from recycled paper.",
+        "My backpack is green, and it has three pockets.",
+        "When I compared notes with Maya, I noticed that I had missed the reason for the final step."
+      ],
+      "answer": 3,
+      "explain": "用一次比較筆記的具體情境支持主題句。",
+      "notes": [
+        "作絕對斷言，沒有發展具體理由。",
+        "偏向材料來源，未發展理解上的缺漏。",
+        "背包的顏色和口袋與筆記的學習效果無關。",
+        "正解。用一次比較筆記的具體情境支持主題句。"
+      ]
+    },
+    {
+      "id": "eng-gsat-paragraph-q2",
+      "q": "Two sentences read: “I wanted to finish the poster alone. _____, asking my partner to check the layout saved me time.” Which transition best fits?",
+      "options": [
+        "For example",
+        "Therefore",
+        "However",
+        "Similarly"
+      ],
+      "answer": 2,
+      "explain": "後句結果與原先想獨自完成的做法形成轉折。",
+      "notes": [
+        "請搭檔幫忙不是「獨自完成」的例子。",
+        "後句不是前句自然推得的結果。",
+        "正解。後句結果與原先想獨自完成的做法形成轉折。",
+        "兩種做法不同，並非相似情況。"
+      ]
+    },
+    {
+      "id": "eng-gsat-paragraph-q3",
+      "q": "An essay prompt asks you to describe a problem in the first paragraph and propose a solution in the second. Which outline best follows the prompt?",
+      "options": [
+        "Paragraph 1 gives the solution. Paragraph 2 introduces an unrelated sports story.",
+        "Both paragraphs retell the same incident without suggesting a change.",
+        "Paragraph 1 explains why students miss announcements. Paragraph 2 suggests one weekly notice and how it would work.",
+        "Both paragraphs list possible solutions without explaining the problem."
+      ],
+      "answer": 2,
+      "explain": "先說明問題，再提出並展開可行的解法。",
+      "notes": [
+        "段落順序和第二段內容都與要求不合。",
+        "沒有提出第二段要求的解法。",
+        "正解。先說明問題，再提出並展開可行的解法。",
+        "缺少第一段要求的問題說明。"
+      ]
+    }
+  ],
+  "eng-gsat-structure-groups": [
+    {
+      "id": "eng-gsat-structure-groups-q1",
+      "q": "Which sentence best fits blank [1]?",
+      "options": [
+        "The team therefore added a short online form for describing a broken item.",
+        "The library decided to replace its Saturday reading program with a book sale.",
+        "To lower the pressure, volunteers first showed them how to use a tool on a piece of scrap material.",
+        "When a repair is not possible, volunteers explain what they found and what the owner might do next.",
+        "The librarian invited several volunteers with repair experience to run the table."
+      ],
+      "answer": 4,
+      "explain": "「each」回指有修理經驗的志工，接著寫每位志工讓物主一起動手。",
+      "notes": [
+        "線上表單回應第三段如何事先判斷能否修理。",
+        "義賣活動無法引出各自帶領物主的修理志工。",
+        "先在練習材料上操作，放在下一段解釋物主緊張後較合理。",
+        "解釋修不成的做法，應接在末段談修理不一定成功的地方。",
+        "「each」回指有修理經驗的志工，接著寫每位志工讓物主一起動手。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-1",
+        "title": "A Repair Table at the Library",
+        "intro": "第 1 組。空格 [1] 至 [4] 在同一篇文章，各空共用下面四題所示的五個句子；建議先記下四個字母再逐題檢查。",
+        "paragraphs": [
+          "On Saturday mornings, people bring broken lamps, toys, and umbrellas to a repair table at the library. The project began when a librarian noticed that visitors often asked where they could learn to fix simple objects. [1] Instead of doing all the work for visitors, each makes sure the owner takes part.",
+          "At first, owners were nervous about handling tools. [2] Once an owner felt comfortable, the volunteer moved on to the actual repair. More people began to ask questions rather than simply wait for a fixed object.",
+          "The team did not want visitors to guess whether their items could be handled. [3] People could then describe the problem before making the trip. If fixing it required special training, the team suggested a professional service.",
+          "Not every item leaves the library in working condition. [4] By the time they leave, even visitors whose items cannot be repaired usually understand the problem better."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q2",
+      "q": "Which sentence best fits blank [2]?",
+      "options": [
+        "The team therefore added a short online form for describing a broken item.",
+        "The library decided to replace its Saturday reading program with a book sale.",
+        "To lower the pressure, volunteers first showed them how to use a tool on a piece of scrap material.",
+        "When a repair is not possible, volunteers explain what they found and what the owner might do next.",
+        "The librarian invited several volunteers with repair experience to run the table."
+      ],
+      "answer": 2,
+      "explain": "先用廢材料練習，可承接 nervous，並引出 felt comfortable。",
+      "notes": [
+        "此段談現場操作的信心，還沒有提出是否值得前來的問題。",
+        "義賣無法解釋物主漸漸敢用工具。",
+        "先用廢材料練習，可承接 nervous，並引出 felt comfortable。",
+        "此段接下來說物主準備好後才進入實際修理。",
+        "邀請志工適合接在介紹修理桌的起源。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-1",
+        "title": "A Repair Table at the Library",
+        "intro": "第 1 組。空格 [1] 至 [4] 在同一篇文章，各空共用下面四題所示的五個句子；建議先記下四個字母再逐題檢查。",
+        "paragraphs": [
+          "On Saturday mornings, people bring broken lamps, toys, and umbrellas to a repair table at the library. The project began when a librarian noticed that visitors often asked where they could learn to fix simple objects. [1] Instead of doing all the work for visitors, each makes sure the owner takes part.",
+          "At first, owners were nervous about handling tools. [2] Once an owner felt comfortable, the volunteer moved on to the actual repair. More people began to ask questions rather than simply wait for a fixed object.",
+          "The team did not want visitors to guess whether their items could be handled. [3] People could then describe the problem before making the trip. If fixing it required special training, the team suggested a professional service.",
+          "Not every item leaves the library in working condition. [4] By the time they leave, even visitors whose items cannot be repaired usually understand the problem better."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q3",
+      "q": "Which sentence best fits blank [3]?",
+      "options": [
+        "The team therefore added a short online form for describing a broken item.",
+        "The library decided to replace its Saturday reading program with a book sale.",
+        "To lower the pressure, volunteers first showed them how to use a tool on a piece of scrap material.",
+        "When a repair is not possible, volunteers explain what they found and what the owner might do next.",
+        "The librarian invited several volunteers with repair experience to run the table."
+      ],
+      "answer": 0,
+      "explain": "加設表單解決不能事先確認的問題，下一句 then describe 正接表單用途。",
+      "notes": [
+        "加設表單解決不能事先確認的問題，下一句 then describe 正接表單用途。",
+        "義賣無法讓訪客提前描述故障。",
+        "試用工具發生在現場，無法讓訪客出發前先描述故障。",
+        "這是到場後發現不能修理的做法。",
+        "志工已在前文出現，這裡要解決出發前無法判斷的問題。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-1",
+        "title": "A Repair Table at the Library",
+        "intro": "第 1 組。空格 [1] 至 [4] 在同一篇文章，各空共用下面四題所示的五個句子；建議先記下四個字母再逐題檢查。",
+        "paragraphs": [
+          "On Saturday mornings, people bring broken lamps, toys, and umbrellas to a repair table at the library. The project began when a librarian noticed that visitors often asked where they could learn to fix simple objects. [1] Instead of doing all the work for visitors, each makes sure the owner takes part.",
+          "At first, owners were nervous about handling tools. [2] Once an owner felt comfortable, the volunteer moved on to the actual repair. More people began to ask questions rather than simply wait for a fixed object.",
+          "The team did not want visitors to guess whether their items could be handled. [3] People could then describe the problem before making the trip. If fixing it required special training, the team suggested a professional service.",
+          "Not every item leaves the library in working condition. [4] By the time they leave, even visitors whose items cannot be repaired usually understand the problem better."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q4",
+      "q": "Which sentence best fits blank [4]?",
+      "options": [
+        "The team therefore added a short online form for describing a broken item.",
+        "The library decided to replace its Saturday reading program with a book sale.",
+        "To lower the pressure, volunteers first showed them how to use a tool on a piece of scrap material.",
+        "When a repair is not possible, volunteers explain what they found and what the owner might do next.",
+        "The librarian invited several volunteers with repair experience to run the table."
+      ],
+      "answer": 3,
+      "explain": "志工解釋故障，使無法修好物件的訪客仍能更理解問題。",
+      "notes": [
+        "表單用在出發前，後一句則寫離開前的收穫。",
+        "義賣和訪客了解故障無關。",
+        "這是修理前的練習，與無法修好的結果不同。",
+        "志工解釋故障，使無法修好物件的訪客仍能更理解問題。",
+        "末段已確立志工的角色，此處需要交代修不成時的做法。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-1",
+        "title": "A Repair Table at the Library",
+        "intro": "第 1 組。空格 [1] 至 [4] 在同一篇文章，各空共用下面四題所示的五個句子；建議先記下四個字母再逐題檢查。",
+        "paragraphs": [
+          "On Saturday mornings, people bring broken lamps, toys, and umbrellas to a repair table at the library. The project began when a librarian noticed that visitors often asked where they could learn to fix simple objects. [1] Instead of doing all the work for visitors, each makes sure the owner takes part.",
+          "At first, owners were nervous about handling tools. [2] Once an owner felt comfortable, the volunteer moved on to the actual repair. More people began to ask questions rather than simply wait for a fixed object.",
+          "The team did not want visitors to guess whether their items could be handled. [3] People could then describe the problem before making the trip. If fixing it required special training, the team suggested a professional service.",
+          "Not every item leaves the library in working condition. [4] By the time they leave, even visitors whose items cannot be repaired usually understand the problem better."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q5",
+      "q": "Which sentence best fits blank [1]?",
+      "options": [
+        "During the trial, staff shifted it once to cover more of the area where people waited.",
+        "They also counted how many vehicles passed during each measurement.",
+        "They measured each street at the same set of times on three different days.",
+        "The students decided to draw all the streets in blue so that the maps would look alike.",
+        "They asked people at the crossing to describe what they noticed."
+      ],
+      "answer": 2,
+      "explain": "各街道用相同時點，正好承接後句如何區別地點和時間的影響。",
+      "notes": [
+        "遮蔭設備還未引進，此時也沒有試行。",
+        "車流量是後一段另外記錄的因素。",
+        "各街道用相同時點，正好承接後句如何區別地點和時間的影響。",
+        "地圖顏色不能控制量測時點。",
+        "行人意見在試行結束後才用來了解舒適度。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-2",
+        "title": "A Cooler Walk to School",
+        "intro": "第 2 組。用相同方式閱讀 [1] 至 [4]；五個候選句中有一個不使用。",
+        "paragraphs": [
+          "When students drew maps of their walk to school, they noticed that one street felt much hotter than the others. Their teacher asked them to keep a record instead of relying on memory. [1] In this way, they could compare streets without confusing the effect of place with the effect of time.",
+          "The hottest street had almost no shade. Still, the students did not assume that sunlight was the only factor. [2] This extra record helped them see whether the amount of traffic might also be related to the readings.",
+          "With the records in hand, the group proposed putting a movable shade near a busy crossing. The city agreed to try the idea for two weeks. [3] Moving the shade was possible because its base could be rolled along the sidewalk.",
+          "At the end of the trial, students measured more than temperature. [4] These comments revealed another benefit: the place where people waited now felt more comfortable, even on days with only a small temperature change."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q6",
+      "q": "Which sentence best fits blank [2]?",
+      "options": [
+        "During the trial, staff shifted it once to cover more of the area where people waited.",
+        "They also counted how many vehicles passed during each measurement.",
+        "They measured each street at the same set of times on three different days.",
+        "The students decided to draw all the streets in blue so that the maps would look alike.",
+        "They asked people at the crossing to describe what they noticed."
+      ],
+      "answer": 1,
+      "explain": "車輛數就是新增的紀錄，可用來與溫度觀測對照。",
+      "notes": [
+        "本段還在蒐集資料，遮蔭設備尚未試行。",
+        "車輛數就是新增的紀錄，可用來與溫度觀測對照。",
+        "固定量測時點處理時間差；下一句的 extra record 明確提到與車流相關。",
+        "畫圖的顏色和車流紀錄無關。",
+        "後句明確談 traffic，行人意見沒有記錄車流。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-2",
+        "title": "A Cooler Walk to School",
+        "intro": "第 2 組。用相同方式閱讀 [1] 至 [4]；五個候選句中有一個不使用。",
+        "paragraphs": [
+          "When students drew maps of their walk to school, they noticed that one street felt much hotter than the others. Their teacher asked them to keep a record instead of relying on memory. [1] In this way, they could compare streets without confusing the effect of place with the effect of time.",
+          "The hottest street had almost no shade. Still, the students did not assume that sunlight was the only factor. [2] This extra record helped them see whether the amount of traffic might also be related to the readings.",
+          "With the records in hand, the group proposed putting a movable shade near a busy crossing. The city agreed to try the idea for two weeks. [3] Moving the shade was possible because its base could be rolled along the sidewalk.",
+          "At the end of the trial, students measured more than temperature. [4] These comments revealed another benefit: the place where people waited now felt more comfortable, even on days with only a small temperature change."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q7",
+      "q": "Which sentence best fits blank [3]?",
+      "options": [
+        "During the trial, staff shifted it once to cover more of the area where people waited.",
+        "They also counted how many vehicles passed during each measurement.",
+        "They measured each street at the same set of times on three different days.",
+        "The students decided to draw all the streets in blue so that the maps would look alike.",
+        "They asked people at the crossing to describe what they noticed."
+      ],
+      "answer": 0,
+      "explain": "it 指 movable shade；下一句解釋底座為何能讓工作人員移動遮蔭設備。",
+      "notes": [
+        "it 指 movable shade；下一句解釋底座為何能讓工作人員移動遮蔭設備。",
+        "車流紀錄是在提出試行方案前已完成。",
+        "此處要交代試行期間對可移動遮蔭設備做了什麼。",
+        "地圖上色與移動實體設備沒有關聯。",
+        "詢問感受適合放在試行結束後。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-2",
+        "title": "A Cooler Walk to School",
+        "intro": "第 2 組。用相同方式閱讀 [1] 至 [4]；五個候選句中有一個不使用。",
+        "paragraphs": [
+          "When students drew maps of their walk to school, they noticed that one street felt much hotter than the others. Their teacher asked them to keep a record instead of relying on memory. [1] In this way, they could compare streets without confusing the effect of place with the effect of time.",
+          "The hottest street had almost no shade. Still, the students did not assume that sunlight was the only factor. [2] This extra record helped them see whether the amount of traffic might also be related to the readings.",
+          "With the records in hand, the group proposed putting a movable shade near a busy crossing. The city agreed to try the idea for two weeks. [3] Moving the shade was possible because its base could be rolled along the sidewalk.",
+          "At the end of the trial, students measured more than temperature. [4] These comments revealed another benefit: the place where people waited now felt more comfortable, even on days with only a small temperature change."
+        ],
+        "sharedOptions": true
+      }
+    },
+    {
+      "id": "eng-gsat-structure-groups-q8",
+      "q": "Which sentence best fits blank [4]?",
+      "options": [
+        "During the trial, staff shifted it once to cover more of the area where people waited.",
+        "They also counted how many vehicles passed during each measurement.",
+        "They measured each street at the same set of times on three different days.",
+        "The students decided to draw all the streets in blue so that the maps would look alike.",
+        "They asked people at the crossing to describe what they noticed."
+      ],
+      "answer": 4,
+      "explain": "詢問等候者的觀察能引出 these comments，也能補充氣溫讀數以外的感受。",
+      "notes": [
+        "移動設備是試行中的操作，沒有產生後句所說的意見。",
+        "車輛數是數值資料，不能承接 these comments。",
+        "此處承接「不只量溫度」，後句需要一項能產生 comments 的活動。",
+        "選擇地圖顏色無法解釋民眾等候時更舒適。",
+        "詢問等候者的觀察能引出 these comments，也能補充氣溫讀數以外的感受。"
+      ],
+      "group": {
+        "id": "eng-gsat-structure-groups-2",
+        "title": "A Cooler Walk to School",
+        "intro": "第 2 組。用相同方式閱讀 [1] 至 [4]；五個候選句中有一個不使用。",
+        "paragraphs": [
+          "When students drew maps of their walk to school, they noticed that one street felt much hotter than the others. Their teacher asked them to keep a record instead of relying on memory. [1] In this way, they could compare streets without confusing the effect of place with the effect of time.",
+          "The hottest street had almost no shade. Still, the students did not assume that sunlight was the only factor. [2] This extra record helped them see whether the amount of traffic might also be related to the readings.",
+          "With the records in hand, the group proposed putting a movable shade near a busy crossing. The city agreed to try the idea for two weeks. [3] Moving the shade was possible because its base could be rolled along the sidewalk.",
+          "At the end of the trial, students measured more than temperature. [4] These comments revealed another benefit: the place where people waited now felt more comfortable, even on days with only a small temperature change."
+        ],
+        "sharedOptions": true
+      }
+    }
+  ],
+  "eng-gsat-long-reading": [
+    {
+      "id": "eng-gsat-long-reading-q1",
+      "q": "What is the main point of the passage?",
+      "options": [
+        "Counting packets was useful, but feedback helped the center understand and improve its program.",
+        "The center required every gardener to answer a survey.",
+        "A community center found that dry soil makes gardening impossible.",
+        "The seed library failed because too many packets were returned."
+      ],
+      "answer": 0,
+      "explain": "全文從計數的侷限寫到讀者回饋促成改進。",
+      "notes": [
+        "全文從計數的侷限寫到讀者回饋促成改進。",
+        "明信片是自願回覆。",
+        "乾土只是部分人遇到的問題。",
+        "未說歸還太多或計畫失敗。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-1",
+        "title": "What a Seed Library Counts",
+        "intro": "閱讀全文，再完成同一組的四題。",
+        "paragraphs": [
+          "A community center started a seed library where neighbors could take small packets of seeds for free. The rules were simple. People could take up to two packets, and if they saved seeds at the end of the season, they could bring some back. Returning seeds was encouraged but not required. The center wanted beginners to try gardening without feeling that an unsuccessful harvest would leave them in debt.",
+          "During its first year, the center counted the number of packets taken. The number rose quickly, which made the project look successful. At a meeting, however, a volunteer asked what the total actually meant. One person might take two packets, then never plant either one. Another might share a single packet with several families. The total showed how often packets left the center, but it said little about what happened in gardens.",
+          "The following spring, the center kept the packet count and added an optional postcard. Borrowers could say whether they planted the seeds and what surprised them. Some cards described problems with dry soil; others explained how a neighbor had helped. Because responding was optional, the volunteer warned that the cards were unlikely to represent everyone. Even so, reports about dry soil led the center to add simple watering instructions to the packets.",
+          "By the end of the second year, the center still could not give a precise figure for how many gardens the project had started. It could, however, point to one improvement it had made in response to what some gardeners actually experienced. That had not been possible when the only record was the number of packets taken."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q2",
+      "q": "Why did the center make returning seeds optional?",
+      "options": [
+        "It believed no one would ever plant the seeds.",
+        "It planned to remove every returning borrower from the program.",
+        "It wanted beginners to feel free to try even if their harvest failed.",
+        "It already knew exactly how many seeds each person would grow."
+      ],
+      "answer": 2,
+      "explain": "第一段說明，避免初學者因收成失敗而有負擔。",
+      "notes": [
+        "中心希望更多人試著種植。",
+        "歸還受到鼓勵。",
+        "第一段說明，避免初學者因收成失敗而有負擔。",
+        "原文說它後來仍無法精準估計成效。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-1",
+        "title": "What a Seed Library Counts",
+        "intro": "閱讀全文，再完成同一組的四題。",
+        "paragraphs": [
+          "A community center started a seed library where neighbors could take small packets of seeds for free. The rules were simple. People could take up to two packets, and if they saved seeds at the end of the season, they could bring some back. Returning seeds was encouraged but not required. The center wanted beginners to try gardening without feeling that an unsuccessful harvest would leave them in debt.",
+          "During its first year, the center counted the number of packets taken. The number rose quickly, which made the project look successful. At a meeting, however, a volunteer asked what the total actually meant. One person might take two packets, then never plant either one. Another might share a single packet with several families. The total showed how often packets left the center, but it said little about what happened in gardens.",
+          "The following spring, the center kept the packet count and added an optional postcard. Borrowers could say whether they planted the seeds and what surprised them. Some cards described problems with dry soil; others explained how a neighbor had helped. Because responding was optional, the volunteer warned that the cards were unlikely to represent everyone. Even so, reports about dry soil led the center to add simple watering instructions to the packets.",
+          "By the end of the second year, the center still could not give a precise figure for how many gardens the project had started. It could, however, point to one improvement it had made in response to what some gardeners actually experienced. That had not been possible when the only record was the number of packets taken."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q3",
+      "q": "What do the two examples in paragraph 2 illustrate?",
+      "options": [
+        "The center was not allowed to count the packets.",
+        "Most borrowers took more than the permitted number of packets.",
+        "One packet always creates several gardens.",
+        "The same packet count can reflect very different activities after borrowing."
+      ],
+      "answer": 3,
+      "explain": "有人借了沒種，也有人把一包分給多戶，計數無法區別。",
+      "notes": [
+        "中心確實使用此指標。",
+        "例子沒有顯示超過兩包。",
+        "只舉一種可能情況。",
+        "有人借了沒種，也有人把一包分給多戶，計數無法區別。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-1",
+        "title": "What a Seed Library Counts",
+        "intro": "閱讀全文，再完成同一組的四題。",
+        "paragraphs": [
+          "A community center started a seed library where neighbors could take small packets of seeds for free. The rules were simple. People could take up to two packets, and if they saved seeds at the end of the season, they could bring some back. Returning seeds was encouraged but not required. The center wanted beginners to try gardening without feeling that an unsuccessful harvest would leave them in debt.",
+          "During its first year, the center counted the number of packets taken. The number rose quickly, which made the project look successful. At a meeting, however, a volunteer asked what the total actually meant. One person might take two packets, then never plant either one. Another might share a single packet with several families. The total showed how often packets left the center, but it said little about what happened in gardens.",
+          "The following spring, the center kept the packet count and added an optional postcard. Borrowers could say whether they planted the seeds and what surprised them. Some cards described problems with dry soil; others explained how a neighbor had helped. Because responding was optional, the volunteer warned that the cards were unlikely to represent everyone. Even so, reports about dry soil led the center to add simple watering instructions to the packets.",
+          "By the end of the second year, the center still could not give a precise figure for how many gardens the project had started. It could, however, point to one improvement it had made in response to what some gardeners actually experienced. That had not been possible when the only record was the number of packets taken."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q4",
+      "q": "What limitation of the postcards does the writer point out?",
+      "options": [
+        "People who chose to respond might not represent all borrowers.",
+        "The cards could not include comments about the soil.",
+        "Returning a card was more expensive than buying seeds.",
+        "Only the volunteers could read or write the cards."
+      ],
+      "answer": 0,
+      "explain": "第三段直接說回覆是自願的，可能無法代表所有人。",
+      "notes": [
+        "第三段直接說回覆是自願的，可能無法代表所有人。",
+        "根據原文，有些卡片寫到乾土。",
+        "未提費用。",
+        "回覆者包括借種子的居民。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-1",
+        "title": "What a Seed Library Counts",
+        "intro": "閱讀全文，再完成同一組的四題。",
+        "paragraphs": [
+          "A community center started a seed library where neighbors could take small packets of seeds for free. The rules were simple. People could take up to two packets, and if they saved seeds at the end of the season, they could bring some back. Returning seeds was encouraged but not required. The center wanted beginners to try gardening without feeling that an unsuccessful harvest would leave them in debt.",
+          "During its first year, the center counted the number of packets taken. The number rose quickly, which made the project look successful. At a meeting, however, a volunteer asked what the total actually meant. One person might take two packets, then never plant either one. Another might share a single packet with several families. The total showed how often packets left the center, but it said little about what happened in gardens.",
+          "The following spring, the center kept the packet count and added an optional postcard. Borrowers could say whether they planted the seeds and what surprised them. Some cards described problems with dry soil; others explained how a neighbor had helped. Because responding was optional, the volunteer warned that the cards were unlikely to represent everyone. Even so, reports about dry soil led the center to add simple watering instructions to the packets.",
+          "By the end of the second year, the center still could not give a precise figure for how many gardens the project had started. It could, however, point to one improvement it had made in response to what some gardeners actually experienced. That had not been possible when the only record was the number of packets taken."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q5",
+      "q": "What problem with the original map is illustrated in the first paragraph?",
+      "options": [
+        "Staff members refused to walk to the attractions.",
+        "Identical time estimates could hide important differences in the walks.",
+        "The map showed only roads outside the station's neighborhood.",
+        "The museum and the garden were on exactly the same route."
+      ],
+      "answer": 1,
+      "explain": "博物館路線須等過路，公園路線有上坡，但都標八分鐘。",
+      "notes": [
+        "原估計就是根據員工步行。",
+        "博物館路線須等過路，公園路線有上坡，但都標八分鐘。",
+        "文中說是附近景點。",
+        "文中描述兩條不同路線。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-2",
+        "title": "The Unfinished Map",
+        "intro": "留意舊版地圖的假設、新版增加的資訊，以及作者對證據的限制。",
+        "paragraphs": [
+          "A station once handed out a map that marked the walking time to several nearby attractions. A museum and a public garden both appeared to be eight minutes away. The estimates came from staff members who had walked each route when the sidewalks were quiet. The numbers were convenient, but they hid differences between the two walks. To reach the museum, people had to cross a wide road that sometimes took several minutes to cross. The garden route had a longer stretch uphill.",
+          "After receiving comments from visitors, the station asked volunteers to repeat both walks. This time, volunteers started at several times of day and noted where they waited or slowed down. They also asked people who regularly used the routes to describe what made the trips tiring. The staff wanted to show that a walk could take the same number of minutes for two people yet demand different kinds of effort.",
+          "The new map used time ranges. Beside the museum, it described the wide crossing; beside the garden, it mentioned the hill. One designer suggested giving each route a single difficulty score. The group kept the descriptions instead, because an uphill section and a long crossing would not affect everyone in the same way.",
+          "The new map still could not tell visitors exactly how long a particular trip would take. It gave them something else: enough information to judge which route might suit them, and which details they might want to ask about before setting out."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q6",
+      "q": "Which information did the volunteers add to the earlier observations?",
+      "options": [
+        "Where walkers tended to wait or slow down at different times.",
+        "The price of a ticket to each attraction.",
+        "The fastest route for drivers at night.",
+        "The number of people who moved to the area."
+      ],
+      "answer": 0,
+      "explain": "第二段說志工改在數個時段出發，記錄停等與減速位置。",
+      "notes": [
+        "第二段說志工改在數個時段出發，記錄停等與減速位置。",
+        "沒有票價調查。",
+        "研究的是步行路線。",
+        "沒有統計住戶人口。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-2",
+        "title": "The Unfinished Map",
+        "intro": "留意舊版地圖的假設、新版增加的資訊，以及作者對證據的限制。",
+        "paragraphs": [
+          "A station once handed out a map that marked the walking time to several nearby attractions. A museum and a public garden both appeared to be eight minutes away. The estimates came from staff members who had walked each route when the sidewalks were quiet. The numbers were convenient, but they hid differences between the two walks. To reach the museum, people had to cross a wide road that sometimes took several minutes to cross. The garden route had a longer stretch uphill.",
+          "After receiving comments from visitors, the station asked volunteers to repeat both walks. This time, volunteers started at several times of day and noted where they waited or slowed down. They also asked people who regularly used the routes to describe what made the trips tiring. The staff wanted to show that a walk could take the same number of minutes for two people yet demand different kinds of effort.",
+          "The new map used time ranges. Beside the museum, it described the wide crossing; beside the garden, it mentioned the hill. One designer suggested giving each route a single difficulty score. The group kept the descriptions instead, because an uphill section and a long crossing would not affect everyone in the same way.",
+          "The new map still could not tell visitors exactly how long a particular trip would take. It gave them something else: enough information to judge which route might suit them, and which details they might want to ask about before setting out."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q7",
+      "q": "Why did the group keep descriptions instead of assigning a single difficulty score?",
+      "options": [
+        "The group could not calculate the walking time at all.",
+        "Different walkers may be affected differently by the same feature.",
+        "The group wanted readers to ignore details about the route.",
+        "The designer proved both routes had the same difficulty."
+      ],
+      "answer": 1,
+      "explain": "一段上坡和一處長時間停等的影響因人而異。",
+      "notes": [
+        "新地圖仍列時間範圍。",
+        "一段上坡和一處長時間停等的影響因人而異。",
+        "保留描述正是要提供這些細節。",
+        "設計者只提出一個計分構想。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-2",
+        "title": "The Unfinished Map",
+        "intro": "留意舊版地圖的假設、新版增加的資訊，以及作者對證據的限制。",
+        "paragraphs": [
+          "A station once handed out a map that marked the walking time to several nearby attractions. A museum and a public garden both appeared to be eight minutes away. The estimates came from staff members who had walked each route when the sidewalks were quiet. The numbers were convenient, but they hid differences between the two walks. To reach the museum, people had to cross a wide road that sometimes took several minutes to cross. The garden route had a longer stretch uphill.",
+          "After receiving comments from visitors, the station asked volunteers to repeat both walks. This time, volunteers started at several times of day and noted where they waited or slowed down. They also asked people who regularly used the routes to describe what made the trips tiring. The staff wanted to show that a walk could take the same number of minutes for two people yet demand different kinds of effort.",
+          "The new map used time ranges. Beside the museum, it described the wide crossing; beside the garden, it mentioned the hill. One designer suggested giving each route a single difficulty score. The group kept the descriptions instead, because an uphill section and a long crossing would not affect everyone in the same way.",
+          "The new map still could not tell visitors exactly how long a particular trip would take. It gave them something else: enough information to judge which route might suit them, and which details they might want to ask about before setting out."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-long-reading-q8",
+      "q": "Which statement best describes what the new map could do?",
+      "options": [
+        "It removed the need to ask questions about either route.",
+        "It helped people make a decision without promising an exact travel time.",
+        "It guaranteed that both trips would take eight minutes.",
+        "It directed every visitor to the garden."
+      ],
+      "answer": 1,
+      "explain": "末段肯定決策資訊，也保留對精準時間的限制。",
+      "notes": [
+        "最後提到地圖能幫人判斷該再問哪些問題。",
+        "末段肯定決策資訊，也保留對精準時間的限制。",
+        "新版改用範圍。",
+        "地圖讓使用者自行判斷合適路線。"
+      ],
+      "group": {
+        "id": "eng-gsat-long-reading-2",
+        "title": "The Unfinished Map",
+        "intro": "留意舊版地圖的假設、新版增加的資訊，以及作者對證據的限制。",
+        "paragraphs": [
+          "A station once handed out a map that marked the walking time to several nearby attractions. A museum and a public garden both appeared to be eight minutes away. The estimates came from staff members who had walked each route when the sidewalks were quiet. The numbers were convenient, but they hid differences between the two walks. To reach the museum, people had to cross a wide road that sometimes took several minutes to cross. The garden route had a longer stretch uphill.",
+          "After receiving comments from visitors, the station asked volunteers to repeat both walks. This time, volunteers started at several times of day and noted where they waited or slowed down. They also asked people who regularly used the routes to describe what made the trips tiring. The staff wanted to show that a walk could take the same number of minutes for two people yet demand different kinds of effort.",
+          "The new map used time ranges. Beside the museum, it described the wide crossing; beside the garden, it mentioned the hill. One designer suggested giving each route a single difficulty score. The group kept the descriptions instead, because an uphill section and a long crossing would not affect everyone in the same way.",
+          "The new map still could not tell visitors exactly how long a particular trip would take. It gave them something else: enough information to judge which route might suit them, and which details they might want to ask about before setting out."
+        ]
+      }
+    }
+  ],
+  "eng-gsat-cloze-group": [
+    {
+      "id": "eng-gsat-cloze-group-q1",
+      "q": "Choose the best answer for blank [1].",
+      "options": [
+        "to setting up",
+        "to set up",
+        "setting up",
+        "set up"
+      ],
+      "answer": 1,
+      "explain": "decide to do 表示決定做某事。",
+      "notes": [
+        "不定詞的 to 後接原形。",
+        "decide to do 表示決定做某事。",
+        "decide 在此句型中接不定詞。",
+        "未加 to 不能接在 decided 後構成此句。"
+      ],
+      "group": {
+        "id": "eng-gsat-cloze-group-1",
+        "title": "A Table for Borrowed Umbrellas",
+        "intro": "同一篇四空，依序完成本節四題。",
+        "paragraphs": [
+          "On rainy days, students often arrived at school with wet backpacks. The student council decided [1] a shelf for shared umbrellas near the front door. Anyone could borrow one, as long as they brought it back the next day.",
+          "During the first week, some umbrellas were not returned. [2] blaming the borrowers, the council asked students what had happened. Several said they forgot because they used a different door when they left school.",
+          "The council [3] a second return point by the back door the following Monday. A volunteer then checked both locations every afternoon. Returns became more regular, [4] meant that more umbrellas were available for the next rainy day."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-cloze-group-q2",
+      "q": "Choose the best answer for blank [2].",
+      "options": [
+        "As long as",
+        "Because",
+        "Instead of",
+        "Despite of"
+      ],
+      "answer": 2,
+      "explain": "instead of blaming 表示以詢問取代責怪。",
+      "notes": [
+        "as long as 表示條件，不合語法與前後文。",
+        "because 直接引出完整子句，此處為動名詞結構。",
+        "instead of blaming 表示以詢問取代責怪。",
+        "despite 本身就是介系詞，不加 of；此處重點也是選擇另一做法。"
+      ],
+      "group": {
+        "id": "eng-gsat-cloze-group-1",
+        "title": "A Table for Borrowed Umbrellas",
+        "intro": "同一篇四空，依序完成本節四題。",
+        "paragraphs": [
+          "On rainy days, students often arrived at school with wet backpacks. The student council decided [1] a shelf for shared umbrellas near the front door. Anyone could borrow one, as long as they brought it back the next day.",
+          "During the first week, some umbrellas were not returned. [2] blaming the borrowers, the council asked students what had happened. Several said they forgot because they used a different door when they left school.",
+          "The council [3] a second return point by the back door the following Monday. A volunteer then checked both locations every afternoon. Returns became more regular, [4] meant that more umbrellas were available for the next rainy day."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-cloze-group-q3",
+      "q": "Choose the best answer for blank [3].",
+      "options": [
+        "adding",
+        "added",
+        "will add",
+        "has added"
+      ],
+      "answer": 1,
+      "explain": "the following Monday 指敘事中一個過去時間，新增已完成。",
+      "notes": [
+        "主句需要有限動詞。",
+        "the following Monday 指敘事中一個過去時間，新增已完成。",
+        "後文已記述新增後的結果。",
+        "現在完成式不合這裡明確的過去敘事時間。"
+      ],
+      "group": {
+        "id": "eng-gsat-cloze-group-1",
+        "title": "A Table for Borrowed Umbrellas",
+        "intro": "同一篇四空，依序完成本節四題。",
+        "paragraphs": [
+          "On rainy days, students often arrived at school with wet backpacks. The student council decided [1] a shelf for shared umbrellas near the front door. Anyone could borrow one, as long as they brought it back the next day.",
+          "During the first week, some umbrellas were not returned. [2] blaming the borrowers, the council asked students what had happened. Several said they forgot because they used a different door when they left school.",
+          "The council [3] a second return point by the back door the following Monday. A volunteer then checked both locations every afternoon. Returns became more regular, [4] meant that more umbrellas were available for the next rainy day."
+        ]
+      }
+    },
+    {
+      "id": "eng-gsat-cloze-group-q4",
+      "q": "Choose the best answer for blank [4].",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 1,
+      "explain": "非限定關係子句承接整個前句，表示歸還規律所帶來的結果。",
+      "notes": [
+        "此處逗號後的非限定子句不能用 that。",
+        "非限定關係子句承接整個前句，表示歸還規律所帶來的結果。",
+        "先行內容不是人。",
+        "what 不能在此回指逗號前的整件事。"
+      ],
+      "group": {
+        "id": "eng-gsat-cloze-group-1",
+        "title": "A Table for Borrowed Umbrellas",
+        "intro": "同一篇四空，依序完成本節四題。",
+        "paragraphs": [
+          "On rainy days, students often arrived at school with wet backpacks. The student council decided [1] a shelf for shared umbrellas near the front door. Anyone could borrow one, as long as they brought it back the next day.",
+          "During the first week, some umbrellas were not returned. [2] blaming the borrowers, the council asked students what had happened. Several said they forgot because they used a different door when they left school.",
+          "The council [3] a second return point by the back door the following Monday. A volunteer then checked both locations every afternoon. Returns became more regular, [4] meant that more umbrellas were available for the next rainy day."
+        ]
+      }
+    }
+  ]
+}

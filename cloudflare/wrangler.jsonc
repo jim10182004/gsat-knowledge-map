@@ -1,0 +1,22 @@
+﻿{
+  // 學測知識地圖：Cloudflare Worker 設定。部署前先執行 node build.mjs 產生 public/ 與 src/quizzes.json。
+  "name": "gsat-knowledge-map",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gsat-knowledge-map",
+      "database_id": "91c2fbc9-ed8a-4f34-9388-86e475f63bb1"
+    }
+  ],
+  "observability": { "enabled": true }
+}

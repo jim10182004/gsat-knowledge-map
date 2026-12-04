@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D 素材授權｜學習進度地圖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6EEDF; --card: #FFFBF3; --ink: #3A2A1C; --muted: #7A6650; --line: #E6D6BC;
+      --accent: #B8741F; --chip: #EFE2C9; --ok: #4E7A2E; --wait: #9A5B12;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #1F1710; --card: #2A2016; --ink: #F6EAD4; --muted: #C9B497; --line: #4A3926;
+        --accent: #F2B04A; --chip: #3A2C1E; --ok: #A9DB72; --wait: #F7A94E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans TC', system-ui, sans-serif; line-height: 1.75; }
+    main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+    a { color: var(--accent); }
+    .back { display: inline-block; margin-bottom: 18px; text-decoration: none; font-weight: 700; }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .lead { color: var(--muted); margin: 0 0 28px; }
+    h2 { font-size: 19px; margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+    .card h3 { margin: 0 0 6px; font-size: 17px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .tag { font-size: 12px; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: var(--chip); }
+    .tag.ok { color: var(--ok); }
+    .tag.wait { color: var(--wait); }
+    dl { display: grid; grid-template-columns: 7em 1fr; gap: 2px 12px; margin: 0; font-size: 14px; }
+    dt { color: var(--muted); }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    ul { padding-left: 1.3em; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; }
+    .scroll { overflow-x: auto; }
+    @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../home.html">← 回到首頁</a>
+    <h1>3D 素材授權與來源</h1>
+    <p class="lead">Savanna World 場景使用的所有外部 3D 素材都是免費、可公開使用的授權。標示「CC BY」的素材依授權要求列出作者、來源、授權與修改內容。這裡列出作者、來源、授權與我們做過的修改。沒有列在這裡的部分（地形、植被、岩石、遠山、知識之樹，以及獅子、長頸鹿模型載入失敗時的備案）都是本網站自己用程式產生的。</p>
+
+    <h2>使用中的素材</h2>
+
+    <div class="card">
+      <h3>斑馬 Zebra <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>作者</dt><dd>Quaternius（Farm Animal Pack）</dd>
+        <dt>來源</dt><dd><a href="https://poly.pizza/m/iclPBR6SBZ" rel="noopener">poly.pizza/m/iclPBR6SBZ</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0 1.0（公眾領域）</a>，可商用、不需署名</dd>
+        <dt>動畫</dt><dd>Idle、Walk、WalkSlow、Run（另有 Jump、Death 未使用）</dd>
+        <dt>修改</dt><dd>動畫關鍵影格重新取樣、網格量化（檔案 384 KB → 217 KB）；顯示時把黑白改成炭黑／米白，並套用全場共用的暖色調</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>獅子 Lion Animated <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>作者</dt><dd><a href="https://sketchfab.com/zamanozitech" rel="noopener">Zee（@zamanozitech）</a></dd>
+        <dt>來源</dt><dd><a href="https://sketchfab.com/3d-models/lion-animated-d30f4862f2464284b157e377e6540d6c" rel="noopener">“Lion Animated” on Sketchfab</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0（姓名標示）</a></dd>
+        <dt>動畫</dt><dd>原檔一條 5 秒動畫，本網站從中切出走路、奔跑、低頭嗅聞三段</dd>
+        <dt>修改</dt><dd>本網站有修改：切分動畫片段；依高度上色（原檔沒有貼圖）；改成平面著色；動畫重新取樣、網格量化（830 KB → 404 KB）；調整大小與色調以配合場景</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>長頸鹿 Reticulated Giraffe <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>作者</dt><dd><a href="https://sketchfab.com/animalanimator" rel="noopener">Animal Animator</a>（<a href="https://animalanimator.com/download-your-free-ai-animated-giraffe-idle-walk-and-run-assets-included/" rel="noopener">animalanimator.com</a>）</dd>
+        <dt>來源</dt><dd><a href="https://sketchfab.com/3d-models/reticulated-giraffe-rigged-animated-b8a7cf34d2614b8c93e76d5300f9aaaa" rel="noopener">“Reticulated Giraffe – Rigged &amp; Animated” on Sketchfab</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0（姓名標示）</a></dd>
+        <dt>動畫</dt><dd>反芻待機、走路、奔跑、伸長脖子吃樹葉（原檔另有踢擊，未使用）</dd>
+        <dt>修改</dt><dd>本網站有修改：減面（58,915 → 9,277 三角形）、移除法線與粗糙度貼圖、貼圖縮小並填補接縫、刪除踢擊動畫、動畫重新取樣與網格量化（9.4 MB → 0.94 MB）；調整大小與色調以配合場景</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>羚羊 Low Poly Gazelle <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>作者</dt><dd><a href="https://sketchfab.com/gameROYadvance" rel="noopener">gameROYadvance</a></dd>
+        <dt>來源</dt><dd><a href="https://sketchfab.com/3d-models/low-poly-gazelle-6f6ebf9b249244d1a96bff6346941d8c" rel="noopener">“Low Poly Gazelle” on Sketchfab</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0（姓名標示）</a></dd>
+        <dt>動畫</dt><dd>待機、低頭吃草、奔跑（沒有走路，移動時用放慢的奔跑當小跑）</dd>
+        <dt>修改</dt><dd>本網站有修改：貼圖轉 JPEG、動畫重新取樣與網格量化（0.61 MB → 0.27 MB）；載入時重新置中與縮放、調整色調以配合場景</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>駱駝 Camel <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>使用場景</dt><dd>埃及金字塔（數學 A）：沙丘商隊、綠洲</dd>
+        <dt>作者</dt><dd><a href="https://sketchfab.com/E.A.Cornell" rel="noopener">eb78（@E.A.Cornell）</a></dd>
+        <dt>來源</dt><dd><a href="https://sketchfab.com/3d-models/camel-99af7daa5baf450ea7b809937937e6d5" rel="noopener">“Camel” on Sketchfab</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0（姓名標示）</a></dd>
+        <dt>動畫</dt><dd>兩種待機（Idle_01、Idle_02）、走路（WalkCycle）</dd>
+        <dt>修改</dt><dd>本網站有修改：拿掉半透明毛髮網格、身體與毯子減面（25,914 → 6,695 面）、移除法線與粗糙度貼圖、貼圖縮到 512 px 並填補接縫、動畫重新取樣與量化（9.4 MB → 0.43 MB）；載入時重新置中與縮放、提亮並調整色調以配合場景</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <h3>驢子 Donkey <span class="tag ok">正式使用</span></h3>
+      <dl>
+        <dt>使用場景</dt><dd>埃及金字塔（尼羅河畔農田）、古希臘學院（橄欖園、葡萄園旁）</dd>
+        <dt>作者</dt><dd>Quaternius</dd>
+        <dt>來源</dt><dd><a href="https://poly.pizza/m/qmX6nhnvp7" rel="noopener">poly.pizza/m/qmX6nhnvp7</a></dd>
+        <dt>授權</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener">CC0 1.0（公眾領域）</a>，可商用、不需署名</dd>
+        <dt>動畫</dt><dd>Idle、Idle_2、Idle_Headlow、Eating、Walk、Gallop（原檔 26 段，只保留這 6 段）</dd>
+        <dt>修改</dt><dd>刪除重複與用不到的動畫、重新取樣與量化（1.09 MB → 0.28 MB）；載入時把 8 個純色網格合併成 1 個（顏色寫進頂點色），並套用場景色調</dd>
+      </dl>
+    </div>
+
+    <h2>修改紀錄</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>日期</th><th>素材</th><th>修改</th></tr></thead>
+        <tbody>
+          <tr><td>2026-11-12</td><td>斑馬、鹿</td><td>從 Poly Pizza 下載原始 GLB</td></tr>
+          <tr><td>2026-11-14</td><td>鹿</td><td>刪除重複動畫</td></tr>
+          <tr><td>2026-11-14</td><td>斑馬、鹿</td><td>動畫重新取樣、網格量化（glTF-Transform）；材質統一（粗糙度、去金屬感、暖色調）</td></tr>
+          <tr><td>2026-11-14</td><td>羚羊</td><td>從 Sketchfab 下載 Gazelle；刪除用不到的動畫、貼圖縮小並填補接縫、重新取樣與量化；停用原本暫代的鹿</td></tr>
+          <tr><td>2026-11-14</td><td>長頸鹿</td><td>從 Sketchfab 下載；減面、移除與縮小貼圖、填補接縫、刪除未使用動畫、重新取樣與量化</td></tr>
+          <tr><td>2026-11-14</td><td>獅子</td><td>從 Sketchfab 下載；切分動畫、依高度上色、平面著色、重新取樣與量化</td></tr>
+          <tr><td>2026-11-15</td><td>羚羊</td><td>停用原本的 Gazelle（上傳者 planeta-elefante 轉傳遊戲與付費素材，授權不可信），改用 gameROYadvance 自製的 Low Poly Gazelle；重新取樣與量化</td></tr>
+          <tr><td>2026-11-15</td><td>駱駝</td><td>從 Sketchfab 下載；刪除毛髮網格、減面、移除與縮小貼圖、填補接縫、重新取樣與量化</td></tr>
+          <tr><td>2026-11-15</td><td>驢子</td><td>從 Poly Pizza 下載；刪除重複與用不到的動畫、重新取樣與量化</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>
